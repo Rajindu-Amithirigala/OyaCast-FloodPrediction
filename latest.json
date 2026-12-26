@@ -1,0 +1,225 @@
+{
+  "run_time_utc": "2026-12-26T07:27:00",
+  "run_time_sl": "2026-12-26T12:57:00",
+  "imerg_data_end_utc": "2026-12-26T02:00:00",
+  "ok": true,
+  "errors": [],
+  "basins": [
+    {
+      "basin": "Attanagalu Oya",
+      "confidence": "high",
+      "alert_rule": "model",
+      "report_time_sl": "2026-12-26T12:30:00",
+      "report_age_h": 0.4,
+      "flood_now": 0,
+      "rain_24h_mm": 2.9,
+      "forecast_next24h_mm": 18.6,
+      "horizons": {
+        "6": {
+          "probability": 0.0011,
+          "threshold": 0.2159,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.857,
+          "past_floods": 21
+        },
+        "12": {
+          "probability": 0.004,
+          "threshold": 0.3137,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.795,
+          "past_floods": 39
+        },
+        "24": {
+          "probability": 0.0111,
+          "threshold": 0.5128,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.5,
+          "past_floods": 90
+        }
+      }
+    },
+    {
+      "basin": "Gin Ganga",
+      "confidence": "high",
+      "alert_rule": "model",
+      "report_time_sl": "2026-12-26T12:30:00",
+      "report_age_h": 0.4,
+      "flood_now": 0,
+      "rain_24h_mm": 17.4,
+      "forecast_next24h_mm": 9.7,
+      "horizons": {
+        "6": {
+          "probability": 0.0012,
+          "threshold": 0.3485,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.679,
+          "past_floods": 28
+        },
+        "12": {
+          "probability": 0.0016,
+          "threshold": 0.434,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.723,
+          "past_floods": 47
+        },
+        "24": {
+          "probability": 0.0097,
+          "threshold": 0.5571,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.649,
+          "past_floods": 94
+        }
+      }
+    },
+    {
+      "basin": "Kalu Ganga",
+      "confidence": "high",
+      "alert_rule": "model",
+      "report_time_sl": "2026-12-26T12:30:00",
+      "report_age_h": 0.4,
+      "flood_now": 0,
+      "rain_24h_mm": 11.3,
+      "forecast_next24h_mm": 17.9,
+      "horizons": {
+        "6": {
+          "probability": 0.0037,
+          "threshold": 0.4562,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.778,
+          "past_floods": 27
+        },
+        "12": {
+          "probability": 0.0041,
+          "threshold": 0.4754,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.864,
+          "past_floods": 44
+        },
+        "24": {
+          "probability": 0.0256,
+          "threshold": 0.607,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.707,
+          "past_floods": 82
+        }
+      }
+    },
+    {
+      "basin": "Kelani Lower",
+      "confidence": "high",
+      "alert_rule": "model",
+      "report_time_sl": "2026-12-26T12:30:00",
+      "report_age_h": 0.4,
+      "flood_now": 0,
+      "rain_24h_mm": 7.9,
+      "forecast_next24h_mm": 16.0,
+      "horizons": {
+        "6": {
+          "probability": 0.0008,
+          "threshold": 0.0636,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.929,
+          "past_floods": 14
+        },
+        "12": {
+          "probability": 0.0014,
+          "threshold": 0.0909,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.957,
+          "past_floods": 23
+        },
+        "24": {
+          "probability": 0.0031,
+          "threshold": 0.2204,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.721,
+          "past_floods": 43
+        }
+      }
+    },
+    {
+      "basin": "Kelani Upper",
+      "confidence": "low",
+      "alert_rule": "rain_threshold",
+      "report_time_sl": "2026-12-26T12:30:00",
+      "report_age_h": 0.4,
+      "flood_now": 0,
+      "rain_24h_mm": 10.1,
+      "forecast_next24h_mm": 16.0,
+      "horizons": {
+        "6": {
+          "probability": 0.0025,
+          "threshold": 0.1653,
+          "alert": false,
+          "rain_threshold_mm": 40.6,
+          "past_catch": 0.421,
+          "past_floods": 19
+        },
+        "12": {
+          "probability": 0.0141,
+          "threshold": 0.2428,
+          "alert": false,
+          "rain_threshold_mm": 40.1,
+          "past_catch": 0.393,
+          "past_floods": 28
+        },
+        "24": {
+          "probability": 0.0369,
+          "threshold": 0.3024,
+          "alert": false,
+          "rain_threshold_mm": 39.4,
+          "past_catch": 0.289,
+          "past_floods": 45
+        }
+      }
+    },
+    {
+      "basin": "Nilwala Ganga",
+      "confidence": "medium",
+      "alert_rule": "model",
+      "report_time_sl": "2026-12-26T12:30:00",
+      "report_age_h": 0.4,
+      "flood_now": 0,
+      "rain_24h_mm": 11.8,
+      "forecast_next24h_mm": 6.1,
+      "horizons": {
+        "6": {
+          "probability": 0.0111,
+          "threshold": 0.4238,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.4,
+          "past_floods": 20
+        },
+        "12": {
+          "probability": 0.0527,
+          "threshold": 0.5122,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.333,
+          "past_floods": 36
+        },
+        "24": {
+          "probability": 0.185,
+          "threshold": 0.657,
+          "alert": false,
+          "rain_threshold_mm": null,
+          "past_catch": 0.151,
+          "past_floods": 73
+        }
+      }
+    }
+  ]
+}
